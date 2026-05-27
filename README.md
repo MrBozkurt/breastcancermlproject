@@ -1,7 +1,7 @@
-# Breast Cancer Diagnostic Predictor 🔬
+# Breast Cancer Diagnostic Predictor
 
 ## Project Overview
-This project is an end-to-end machine learning classification pipeline designed to predict whether a breast mass is malignant or benign based on digitized image measurements of fine needle aspirates (FNA). In medical diagnostics, minimizing False Negatives is critical; therefore, this pipeline specifically optimizes for **Recall** to ensure malignant cases are not missed.
+This project is a machine learning classification pipeline designed to predict whether a breast mass is malignant or benign based on digitized image measurements. In medical diagnostics, minimizing False Negatives is critical; therefore, this pipeline specifically optimizes for **Recall** to ensure malignant cases are not missed.
 
 ## Tech Stack
 * **Language:** Python
@@ -26,3 +26,8 @@ The dataset utilized is the Breast Cancer Wisconsin (Diagnostic) dataset. It con
 1. Clone this repository.
 2. Install the required libraries: `pip install pandas numpy scikit-learn matplotlib seaborn`
 3. Run the python script to train the model and view the classification report.
+
+## Data Source & Attribution
+The dataset used in this project is the Breast Cancer Wisconsin (Diagnostic) Data Set, provided by the [UCI Machine Learning Repository](https://archive.ics.uci.edu/ml/machine-learning-databases/breast-cancer-wisconsin/wdbc.data). 
+
+**Citation:** Wolberg, W., Mangasarian, O., Street, N., & Street, W. (1993). Breast Cancer Wisconsin (Diagnostic) [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5DW2B.
